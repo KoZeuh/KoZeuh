@@ -1,122 +1,61 @@
-<div align="center">
-<a href="https://www.kozeuh-dev.fr">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:5EAD68&height=200&section=header&text=KoZeuh&fontSize=60&fontColor=e6edf3&fontAlignY=38&desc=FullStack%20Web%20Developer%20%7C%20FiveM%20Developer&descSize=18&descAlignY=58&descColor=a6d98b&animation=fadeIn" />
-</a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5EAD68&center=true&vCenter=true&width=500&lines=Founder+%40+KOX-Core+Studio;Lua+%7C+TypeScript+%7C+Vue.js" alt="Typing SVG" />
-<br/>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=KoZeuh&style=for-the-badge&color=5EAD68" />
-  <img src="https://img.shields.io/github/followers/KoZeuh?style=for-the-badge&color=5EAD68&labelColor=0d1117&label=Followers" />
-</p>
-</div>
-
-## <p align="center">🚀 About Me</p>
-
-<div align="center">
-
-| | |
-|---|---|
-| 💻 **Founder** | [WebReflexe](https://webreflexe.fr) |
-| 🔫​ **Founder** | [WARBREACH](https://warbreach.com) |
-| 🛒 **Founder & Lead Dev** | [KOX-Core Studio](https://kox-core.tebex.io) |
-| 👨‍💻 **Ex-Lead Dev** | **NewTown RP** *(2020 → 2025)* |
-| 🕹 **Ex-Lead Dev** | **Last RP** *(2022 → 2023)* |
-
-</div>
+<a href="https://www.kozeuh-dev.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="KoZeuh, more than a developer. A curved wall of projects."></picture></a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@kozeuhdev">
-    <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://discord.com/users/700100983648419902">
-    <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.kozeuh-dev.fr">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=firefox&logoColor=5EAD68" />
-  </a>
-  &nbsp;
-  <a href="https://kox-core.tebex.io">
-    <img src="https://img.shields.io/badge/KOX--Core%20Studio-5EAD68?style=for-the-badge&logo=shopify&logoColor=0d1117" />
-  </a>
+  Full-stack developer: back-end, web security, automation, FiveM scripts and AI-crafted visuals.<br>
+  Founder of <a href="https://webreflexe.fr">WebReflexe</a>, <a href="https://warbreach.com">WARBREACH</a> and <a href="https://kox-core.tebex.io">KOX-Core Studio</a>. Formerly lead developer at NewTown RP (2020–2025) and Last RP (2022–2023).
 </p>
 
-## <p align="center">🛠️ Technologies & Tools</p>
+<p align="center">
+  <a href="https://www.kozeuh-dev.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-portfolio-dark.svg"><img src="assets/key-portfolio-light.svg" width="148" alt="Portfolio"></picture></a>
+  <a href="https://warbreach.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-warbreach-dark.svg"><img src="assets/key-warbreach-light.svg" width="148" alt="WARBREACH"></picture></a>
+  <a href="https://webreflexe.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-webreflexe-dark.svg"><img src="assets/key-webreflexe-light.svg" width="148" alt="WebReflexe"></picture></a>
+  <a href="https://kox-core.tebex.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-kox-core-dark.svg"><img src="assets/key-kox-core-light.svg" width="148" alt="KOX-Core Studio"></picture></a>
+  <br>
+  <a href="https://discord.com/users/700100983648419902"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-discord-dark.svg"><img src="assets/key-discord-light.svg" width="78" alt="Discord"></picture></a>
+  <a href="https://www.youtube.com/@kozeuhdev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-youtube-dark.svg"><img src="assets/key-youtube-light.svg" width="78" alt="YouTube"></picture></a>
+  <a href="https://x.com/kozeuh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-x-dark.svg"><img src="assets/key-x-light.svg" width="78" alt="X"></picture></a>
+  <a href="https://www.tiktok.com/@kozeuh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/key-tiktok-dark.svg"><img src="assets/key-tiktok-light.svg" width="78" alt="TikTok"></picture></a>
+</p>
 
-<div align="center">
+<h3 align="center">Now showing</h3>
 
-🟢 Advanced &nbsp;|&nbsp; 🟡 Working &nbsp;|&nbsp; 🔵 Learning
-
-<br/>
+<p align="center">
+  <a href="https://warbreach.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-warbreach-dark.svg"><img src="assets/exhibit-warbreach-light.svg" width="100%" alt="WARBREACH, FiveM Battle Royale server"></picture></a>
+</p>
+<p align="center">
+  <a href="https://webreflexe.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-webreflexe-dark.svg"><img src="assets/exhibit-webreflexe-light.svg" width="412" align="top" alt="WebReflexe, web platform"></picture></a>
+  <a href="https://res.cloudinary.com/dk1evmlbr/video/upload/v1797480015/NewTown-v3-teaser_kug2ru.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-newtown-dark.svg"><img src="assets/exhibit-newtown-light.svg" width="412" align="top" alt="NewTown RP v3, watch the teaser"></picture></a>
+</p>
+<p align="center">
+  <a href="https://cdn.warbreach.com/videos/warbreach-battle-royale-gta-v-en.mp4">WARBREACH trailer</a> · <a href="https://discord.gg/wvfUmF2j9B">WARBREACH Discord</a> · <a href="https://www.youtube.com/@warbreachEN">WARBREACH on YouTube</a>
+</p>
 
 <details>
-<summary><b>🎮 Game Scripting</b></summary>
-<br/>
+<summary><b>Open the reserve</b>: the rest of the collection, with its links</summary>
+<br>
 
-| 🟢 Advanced |
-|:---:|
-| ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+**Web**: [WARBREACH site](https://warbreach.com) · [Méridienne](https://github.com/KoZeuh/Meridienne-NextJS-ESGI) · [GOStore](https://github.com/KoZeuh/GO-Project-ESGI) · [Michelin Hackathon](https://github.com/KoZeuh/Michelin-Project) · [Vue 3 + AdonisJS 7 template](https://github.com/KoZeuh/Template-Vue3-Adonis7) · [LiveDesk](https://github.com/KoZeuh/LiveDesk-Project-ESGI) · [VueMyBurger](https://github.com/KoZeuh/VueMyBurger-VueJS-ESGI) · [Tailwind Weather](https://github.com/KoZeuh/Meteo-Tailwind-ESGI) · [myCine](https://github.com/KoZeuh/myCine-Wordpress-ESGI) · [kTrelloc](https://github.com/KoZeuh/kTrelloc-Project-VueJS-ESGI) · [Full-stack Docker template](https://github.com/KoZeuh/Template-FullStack-Docker) · [Vue 3 template](https://github.com/KoZeuh/Template-Vue3-TypeScript) · [kCombinGame](https://github.com/KoZeuh/kCombinGame-TypeScript-ESGI) · [kELaptop](https://github.com/KoZeuh/kELaptop-Laravel-ESGI) · [kBlog](https://github.com/KoZeuh/Blog-Laravel-ESGI) · [ESGI Quiz](https://github.com/KoZeuh/Quiz-Symfony-ESGI) · [Captcha generator](https://github.com/KoZeuh/Captcha-Generator-PHP-ESGI) · [MarieTeam](https://marieteam.kozeuh-dev.fr/) · [GeekStoreMobile](https://geekstoremobile.kozeuh-dev.fr/site/index.php?i=accueil) · [Portfolio v4](https://portfolio-v4.kozeuh-dev.fr) · [Portfolio v3](https://portfolio-v3.kozeuh-dev.fr)
+
+**FiveM**: [Web template](https://template-web-fivem.kozeuh-dev.fr) · [Loading screen](https://forum.cfx.re/t/standalone-modern-loading-screen-v1-kox-core/5244693) · [Loot Box](https://forum.cfx.re/t/esx-qbcore-standalone-loot-box-case-opening-kox-core/4914925) · [Christmas event](https://forum.cfx.re/t/esx-qbcore-standalone-event-christmas-can-be-changed-kox-core/4915395)
+
+**Games**: [kGame (Unity)](https://github.com/KoZeuh/leKGame)
 
 </details>
 
-<details>
-<summary><b>💻 Frontend</b></summary>
-<br/>
+<h3 align="center">My keyboard</h3>
 
-| 🟢 Advanced | 🟡 Working |
-|:---:|:---:|
-| ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white) ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) |
+<p align="center">
+  <a href="https://www.kozeuh-dev.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keyboard-core-dark.svg"><img src="assets/keyboard-core-light.svg" width="412" align="top" alt="Strong command: Lua, TypeScript, Vue.js, Nuxt, AdonisJS, Laravel, Symfony, Prisma, MySQL, Tailwind CSS, Bootstrap, Git, GitHub, Trello"></picture></a>
+  <a href="https://www.kozeuh-dev.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/keyboard-more-dark.svg"><img src="assets/keyboard-more-light.svg" width="412" align="top" alt="Solid knowledge: React, Next.js, Inertia, Express, PostgreSQL, Redis, SQLite, Docker, Vite, Framer Motion, GSAP, discord.js. Improving: Go, Gin, NestJS, MongoDB, WebRTC, Socket.io, Kubernetes, Terraform"></picture></a>
+</p>
 
-</details>
+<h3 align="center">A year at the keyboard</h3>
 
-<details>
-<summary><b>⚙️ Backend</b></summary>
-<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="GitHub contributions over the last year"></picture>
 
-| 🟢 Advanced | 🟡 Working |
-|:---:|:---:|
-| ![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white) | ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) |
+<h3 align="center">A project to build?</h3>
 
-</details>
-
-<details>
-<summary><b>🗄️ Databases</b></summary>
-<br/>
-
-| 🟢 Advanced | 🟡 Working | 🔵 Learning |
-|:---:|:---:|:---:|
-| ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) |
-
-</details>
-
-<details>
-<summary><b>🧰 Tools & DevOps</b></summary>
-<br/>
-
-| 🟢 Advanced | 🟡 Working | 🔵 Learning |
-|:---:|:---:|:---:|
-| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0079BF?style=for-the-badge&logo=trello&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) |
-
-</details>
-
-</div>
-
-## <p align="center">📊 GitHub Stats</p>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kozeuh&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=5EAD68&icon_color=5EAD68&text_color=E6EDF3" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kozeuh&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=5EAD68&text_color=E6EDF3&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=kozeuh&theme=github-dark&hide_border=true&background=0D1117&stroke=21262D&ring=5EAD68&fire=5EAD68&currStreakLabel=5EAD68&sideLabels=7DBF7D&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kozeuh&theme=github-compact&bg_color=0d1117&color=5EAD68&line=5EAD68&point=7DBF7D&area=true&hide_border=true" alt="Activity Graph" />
-
-</div>
+<p align="center">
+  Web app, automation, security, FiveM, visuals or something else:<br>
+  <a href="https://discord.com/users/700100983648419902">tell me about it on Discord</a> or start with <a href="https://www.kozeuh-dev.fr">my portfolio</a>.
+</p>
